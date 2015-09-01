@@ -11,7 +11,7 @@
 		+ TF-IDF transformation
 		+ creation of linguistic features like POS tagging
 		+ resulting feature vector is a union of TF-IDF vector and POS tagged values
-                + Word2Vec
+		+ Word2Vec
 
 ## Resources
 * [Twitter Sentiment Corpus by Sanders Analytics](http://www.sananalytics.com/lab/twitter-sentiment/)
