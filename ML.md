@@ -1,7 +1,7 @@
 ## Steps
 * Use [Sander's Twitter Sentiment Corpus](http://www.sananalytics.com/lab/twitter-sentiment/) for batch training to get initial weights for [StreamingLogisticRegressionWithSGD](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.classification.StreamingLogisticRegressionWithSGD)
 * Use two models:
-	- 1st pos/neg vs. rest whith answers if a tweet has sentiment at all
+	- 1st pos/neg vs. rest with answers if a tweet has sentiment at all
 	- 2nd pos vs. neg
 * Model evaluation
 	- use grid search cross validation for finding best hyperparameters
